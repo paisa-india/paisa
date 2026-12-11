@@ -1,8 +1,8 @@
 {
   "connector": "union-budget",
   "status": "healthy",
-  "lastSuccess": "2026-10-05T20:25:28.856Z",
-  "lastCheck": "2026-10-05T20:25:28.856Z",
+  "lastSuccess": "2026-12-11T18:33:22.916Z",
+  "lastCheck": "2026-12-11T18:33:22.916Z",
   "recordCount": 211,
   "reason": null
 }
